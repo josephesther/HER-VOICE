@@ -1,0 +1,113 @@
+/* about section */
+.about-her-voice{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 90px auto;
+}
+.abt-text{
+    width: 500px;
+    padding-left: 20px;
+}
+.abt-text h2{
+    text-align: left;
+}
+.abt-text p{
+    font-size: 20px;
+    line-height: 1.6;
+}
+.abt-img img{
+    width: 500px;
+}
+
+/* mission-vision */
+.box-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 20px auto;
+}
+.box{
+    width: 400px;
+    line-height: 1.6;
+}
+.box h4{
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+.box p{
+    font-size: 17px;
+}
+/* .readmore about us {
+    color: white;
+    background-color: hsla(300, 93%, 45%, 0.601);
+    padding: 5px 10px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-top: 1.5rem;
+}
+.about us image{
+    object-fit: cover;
+    box-shadow: 0 10px 30px;
+    background-size: cover;
+    background-color: white;
+    background-repeat: no-repeat;
+    background-blend-mode: screen;
+    display: flex;
+} */ 
+
+/* Founder */
+.founder-story{
+    padding: 2rem;
+    margin: 50px auto;
+    background-color:#f7dfe5;
+}
+
+.founder-container{
+    display: flex;
+    justify-content: space-around;
+}
+.founder-img img{
+    width: 300px;
+    border-radius: 50%;
+}
+.founder{
+    width: 600px;
+}
+.founder p{
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+
+/* Why founded */
+.why-founded{
+    margin: 50px auto;
+}
+.founded-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.brand-img img{
+    width: 300px;
+    border-radius: 50%;
+}
+.brand-story{
+    width: 600px;
+}
+.brand-story p{
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+/* short media bio */
+.box-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 20px;
+}
+
+
